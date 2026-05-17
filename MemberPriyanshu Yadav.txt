@@ -1,0 +1,9 @@
+Member:Priyanshu Yadav
+
+Use: This project is focused on building a flight tracking and analysis system that allows users to monitor the real-time location of a specific flight—such as that of a close friend—on a minute-by-minute basis using the flight number. In addition, the system will gather flight data over a week to calculate and recommend the average travel time between two locations, taking into account delays and variations. A background job will automatically collect data for at least three flights per day between selected locations, store this information in a local database, and compute average journey times based on real-world performance, helping users make informed travel decisions.
+
+Steps to Run The Project:
+1. Download the whole project from the repository or Google Classroom.  
+2. Extract the zip file and navigate to the folder containing all project files.  
+3. Open the file respective files in android studio.  
+4. Run the program.
